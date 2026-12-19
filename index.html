@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#050505" />
+    <title>Classic Pac-Man Arcade</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main id="game-container">
+      <header>
+        <h1>PAC-MAN</h1>
+        <div class="stat">
+          <span class="label">SCORE</span><b id="score">0</b>
+        </div>
+        <div class="stat">
+          <span class="label">LIVES</span
+          ><span id="lives" aria-label="3 lives"></span>
+        </div>
+      </header>
+      <div id="maze-wrap">
+        <div id="game-board" role="grid" aria-label="Pac-Man maze"></div>
+        <div id="overlay" class="visible">
+          <div id="overlay-message">PRESS START</div>
+          <p id="overlay-detail">Use W A S D or arrow keys</p>
+          <button id="overlay-button">Start Game</button>
+        </div>
+      </div>
+      <nav id="controls" aria-label="Game controls">
+        <button id="pause-btn">Pause</button
+        ><button id="restart-btn">Restart</button>
+      </nav>
+      <div id="dpad" aria-label="Touch direction controls">
+        <button class="dpad-btn up" data-dir="up" aria-label="Up"></button
+        ><button
+          class="dpad-btn left"
+          data-dir="left"
+          aria-label="Left"
+        ></button
+        ><button
+          class="dpad-btn right"
+          data-dir="right"
+          aria-label="Right"
+        ></button
+        ><button
+          class="dpad-btn down"
+          data-dir="down"
+          aria-label="Down"
+        ></button>
+      </div>
+      <p class="help">
+        WASD / arrows · P to pause · Eat the cherry for POWER RUSH!
+      </p>
+    </main>
+  </body>
+</html>
